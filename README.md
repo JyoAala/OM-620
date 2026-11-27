@@ -178,4 +178,4 @@ The notebook uses relative paths, so the `data` and `notebooks` folders should r
 
 ## AI assistance disclosure
 
-I used ChatGPT to help organize the two submitted notebooks into one notebook and to edit the Markdown for this portfolio. The dataset, cleaning decisions, code, and calculations come from our submitted Assignments 1 and 2. I reviewed the combined notebook and ran all cells before publishing it.
+I used ChatGPT to organize the Markdown for this portfolio. The dataset, cleaning decisions, code, and calculations are from our Assignments 1 and 2.
