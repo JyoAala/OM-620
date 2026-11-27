@@ -1,4 +1,4 @@
-# OM 620 Inventory Analysis and Safety Stock
+# Inventory Analysis and Safety Stock Modeling
 
 ## Project overview
 
