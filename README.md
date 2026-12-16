@@ -133,6 +133,12 @@ The normal formula assumes demand is normally distributed. For the Assignment 2 
 
 The empirical average was 7.82 units, or about 6.5%, lower than the normal-method average. This comparison showed me that the demand assumption can change the recommended safety stock.
 
+### Visual comparison
+
+![Bar chart comparing average safety stock at the 95% service level. The normal formula produced 119.85 units and the empirical quantile produced 112.02 units.](plots/om620_average_safety_stock_95.png)
+
+*Figure 1. The empirical method produced a lower average safety-stock estimate than the normal formula, showing that the demand assumption can affect the recommendation.*
+
 ## What I learned
 
 This project helped me connect the separate data-cleaning and data-transformation steps to a business calculation. I learned that the final formula is only one part of the analysis. The results also depend on how missing values, negative values, and unusual lead times are handled.
@@ -148,6 +154,8 @@ OM-620/
 │   └── transaction_data.csv
 ├── notebooks/
 │   └── om620_assignments.ipynb
+├── plots/
+│   └── om620_average_safety_stock_95.png
 ├── LICENSE
 └── README.md
 ```
